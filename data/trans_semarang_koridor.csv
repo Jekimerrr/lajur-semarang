@@ -1,0 +1,17 @@
+kode,jenis,asal,tujuan,lintasan_utama,jam_operasi,tahun_buka,armada,kecamatan_dilalui
+K1,Koridor utama,Terminal Mangkang,Terminal Penggaron,"Tugurejo, Krapyak, Kalibanteng, Pemuda, Simpang Lima, Gayamsari, Plamongan",05.30-17.45,2009,27 bus listrik (2026),Tugu;Ngaliyan;Semarang Barat;Semarang Tengah;Semarang Selatan;Gayamsari;Pedurungan
+K2,Koridor utama,Terminal Terboyo,Terminal Sisemut (Ungaran),"Kaligawe, Balaikota, Kariadi, Jatingaleh, Setiabudi, Banyumanik",05.30-17.30,2012,24 bus medium (2026),Genuk;Gayamsari;Semarang Timur;Semarang Tengah;Gajahmungkur;Candisari;Banyumanik
+K3A,Koridor utama,Pelabuhan Tanjung Emas,Kagok,"Pengapon, Peterongan, Java Mall, Jatingaleh, Akpol, Simpang Lima, Poncol",05.30-17.30,2014,,Semarang Utara;Semarang Timur;Semarang Selatan;Candisari;Semarang Tengah
+K3B,Koridor utama,Pelabuhan Tanjung Emas,Elisabeth,"Balaikota, Pandanaran, Simpang Lima, Siranda, Jatingaleh, Peterongan",05.30-17.30,2014,,Semarang Utara;Semarang Tengah;Semarang Selatan;Candisari;Gajahmungkur
+K4,Koridor utama,Stasiun Tawang (Mpu Tantular),Terminal Cangkiran,"Pengapon, Balaikota, Krapyak, UIN Walisongo, Ngaliyan, BSB, Mijen",05.30-17.30,2013,,Semarang Utara;Semarang Timur;Semarang Tengah;Semarang Barat;Ngaliyan;Mijen
+K5,Koridor utama,PRPP,Meteseh,"Puri Anjasmoro, Bandara, Karangayu, Kariadi, Simpang Lima, Java Mall, Kedungmundu",05.30-17.30,2017,,Semarang Barat;Semarang Tengah;Semarang Selatan;Candisari;Tembalang
+K6,Koridor utama,Undip (RSND),Unnes (Taman Anggur),"Polines, Banyumanik, Ngesrep, Jatingaleh, Kagok, Akpol, Teuku Umar",05.30-17.30,2017,,Tembalang;Banyumanik;Candisari;Gajahmungkur;Gunungpati
+K7,Koridor utama,Terminal Terboyo,Pengapon / Raden Patah,"Genuk, Bangetayu, Palebon, Tlogosari, Penjaringan",05.30-17.30,2018,,Genuk;Pedurungan;Gayamsari;Semarang Timur
+K8,Koridor utama,Simpang Lima,Terminal Cangkiran (via Gunungpati),"Cakrawala, Karangayu, Pandanaran, Manyaran, Gunungpati, Jatibarang",05.30-17.30,2019,,Semarang Selatan;Semarang Barat;Gunungpati;Mijen
+F1A,Feeder,Koramil Ngaliyan,Masjid Kapal,"Beringin, Tugu Lilin, Gondosari, Podorejo",05.30-17.45,,11 bus,Ngaliyan
+F1B,Feeder,Koramil Ngaliyan,Kokrosono,"Wahyu Utomo, Krapyak, RSUD Tugurejo, Cakrawala",05.30-17.45,,11 bus,Ngaliyan;Semarang Barat;Tugu
+F2A,Feeder,Terminal Terboyo,Super Indo Tlogosari,"Kaligawe, Halmahera, Gayamsari",05.30-17.45,,,Genuk;Gayamsari;Pedurungan
+F2B,Feeder,Terminal Terboyo,SMAN 15 (Kedungmundu),"Genuk Indah, Gebangsari, Pedurungan, Palebon",05.30-17.45,,,Genuk;Pedurungan;Tembalang
+F3,Feeder,Terminal Penggaron,Terminal Banyumanik,"Plamongan Indah, Klipang, Kedungmundu, Tembalang, Polines",05.30-17.45,2022,12 bus,Pedurungan;Tembalang;Banyumanik
+F4,Feeder,Terminal Gunungpati,Unnes / BSB City,"Ngrembel, Patemon, Kalisegoro, Cepoko, Jatibarang",05.30-17.45,2020,11 bus (F4B),Gunungpati;Mijen
+M,Layanan malam,Terminal Mangkang,Simpang Lima,"Texmaco, Krapyak, Balaikota, Pandanaran",17.30-23.00,,,Tugu;Semarang Barat;Semarang Tengah;Semarang Selatan

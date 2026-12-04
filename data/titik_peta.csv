@@ -1,0 +1,23 @@
+kategori,nama,lat,lon,keterangan,waktu,sumber
+Rawan macet,Jalan Kaligawe,-6.9560,110.4530,"Jalur Pantura timur; diperparah banjir dan rob",Pagi & sore hari kerja,S27
+Rawan macet,Jatingaleh,-7.0280,110.4190,"Simpul jalan menuju kawasan atas & gerbang tol",Jam berangkat & pulang kerja,X00
+Rawan macet,Jalan Setiabudi (Srondol),-7.0580,110.4170,"Jalur utama Semarang atas - Ungaran",Jam berangkat & pulang kerja,X00
+Rawan macet,Simpang Lima,-6.9903,110.4229,"Pusat keramaian kota",Malam hari & akhir pekan,X00
+Rawan macet,Mangkang,-6.9710,110.2960,"Pintu masuk barat kota, banyak kendaraan besar",Sepanjang hari,X00
+Rawan macet,Kalibanteng - Jl. Siliwangi,-6.9800,110.3860,"Jalan akses masuk kota; derajat kejenuhan (LOS) 0,94 pada jam siang",Siang hari kerja,S31;S32
+Rawan macet,Jl. Arteri Soekarno-Hatta / Majapahit,-6.9990,110.4600,"Macet parah saat banjir 28 Okt 2025 (2 km = 1,5 jam)",Saat hujan/banjir,S27
+Rawan macet,Kawasan Mijen - BSB,-7.0400,110.3250,"Dishub mencatat tiga titik kemacetan dan menerapkan rekayasa lalu lintas",Jam sibuk,S29
+Rawan macet,Akses Undip Tembalang,-7.0480,110.4380,"Sekitar 10 titik langganan macet di kawasan kampus",Jam kuliah & pulang kerja,S30
+Rawan banjir/rob,Bandarharjo,-6.9550,110.4180,"Permukiman terendam rob",Saat pasang,S28
+Rawan banjir/rob,Tanjung Mas - Tambak Lorok,-6.9490,110.4400,"Rob merendam kawasan pelabuhan & kampung nelayan",Saat pasang,S28
+Rawan banjir/rob,Kemijen,-6.9660,110.4440,"Kelurahan pesisir rawan rob",Saat pasang,S26
+Rawan banjir/rob,Tambakrejo (Gayamsari),-6.9690,110.4580,"Tergenang saat banjir Okt 2025",Musim hujan,S26
+Rawan banjir/rob,Muktiharjo Lor - Kaligawe (Genuk),-6.9600,110.4700,"Genangan di jalur Kaligawe",Musim hujan,S26
+Rawan banjir/rob,Mangunharjo (Tugu),-6.9530,110.3000,"Kawasan pesisir barat rawan rob",Saat pasang,X00
+Terminal,Terminal Mangkang,-6.9710,110.2930,"Terminal tipe A, ujung barat Koridor 1",,X00
+Terminal,Terminal Terboyo,-6.9530,110.4640,"Terminal tipe C, ujung Koridor 2 & 7",,X00
+Terminal,Terminal Penggaron,-7.0215,110.4960,"Ujung timur Koridor 1, awal Trans Jateng Semarang-Grobogan",,X00
+Stasiun,Stasiun Semarang Tawang,-6.9645,110.4278,"Stasiun utama kelas eksekutif",,X00
+Stasiun,Stasiun Semarang Poncol,-6.9725,110.4150,"Stasiun kelas ekonomi",,X00
+Bandara,Bandara Jenderal Ahmad Yani,-6.9727,110.3742,"2,37 juta penumpang (2025)",,S25
+Pelabuhan,Pelabuhan Tanjung Emas,-6.9480,110.4250,"Ujung Koridor 3A/3B",,X00

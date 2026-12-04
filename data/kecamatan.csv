@@ -1,0 +1,17 @@
+kecamatan,persen_penduduk,kepadatan_per_km2,lat,lon,rawan_banjir_rob,sumber
+Mijen,5.31,1591.35,-7.060,110.310,tidak,S18
+Gunungpati,5.94,1729.00,-7.085,110.375,tidak,S18
+Banyumanik,8.46,4822.53,-7.070,110.420,tidak,S18
+Gajahmungkur,3.32,6030.73,-7.010,110.410,tidak,S18
+Semarang Selatan,3.67,10456.73,-6.995,110.427,tidak,S18
+Candisari,4.46,11820.08,-7.012,110.430,tidak,S18
+Tembalang,11.73,5038.38,-7.050,110.455,tidak,S18
+Pedurungan,11.60,9309.77,-7.000,110.480,ya,S18;S26
+Genuk,7.82,5099.22,-6.960,110.490,ya,S18;S26
+Gayamsari,4.15,11319.94,-6.985,110.455,ya,S18;S26
+Semarang Timur,3.92,12261.64,-6.975,110.437,ya,S18;S26
+Semarang Utara,6.96,10347.60,-6.955,110.415,ya,S18;S26
+Semarang Tengah,3.26,10672.11,-6.980,110.418,tidak,S18
+Semarang Barat,8.81,6888.81,-6.980,110.390,ya,S18;S28
+Tugu,1.99,1201.59,-6.970,110.330,ya,S18;S28
+Ngaliyan,8.59,3384.58,-7.005,110.345,tidak,S18

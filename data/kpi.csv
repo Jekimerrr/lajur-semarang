@@ -1,0 +1,38 @@
+kunci,modul,indikator,nilai,satuan,periode,sumber,catatan
+ts_armada_2025a,Trans Semarang,Armada Trans Semarang,287,bus,Jan 2025,S01,
+ts_armada_2025b,Trans Semarang,Armada Trans Semarang (rincian Kemenhub),304,bus,Mei 2025,S06,"25 besar, 116 medium, 133 mikro, 30 eks peremajaan"
+ts_armada_2026,Trans Semarang,Total armada (dasar peremajaan),283,bus,Jul 2026,S02,
+ts_operasi_2026,Trans Semarang,Armada beroperasi saat peremajaan,132,bus,Agt 2026,S03,Termasuk 75 bus baru
+ts_bus_baru_2026,Trans Semarang,Bus baru yang sudah beroperasi,75,bus,Agt 2026,S03,
+ts_target_remaja,Trans Semarang,Target peremajaan armada 2026,132,bus,2026,S02,
+ts_bus_listrik,Trans Semarang,Bus listrik Koridor 1,27,bus,2026,S02,Menggantikan 25 bus diesel keluaran 2015 (S37)
+ts_k2_armada,Trans Semarang,Armada Koridor 2,24,bus medium,2026,S02,
+ts_koridor,Trans Semarang,Koridor utama,8,koridor,2025,S06,
+ts_feeder,Trans Semarang,Rute feeder,4,rute,2025,S06,
+ts_malam,Trans Semarang,Layanan malam,1,rute,2025,S06,
+ts_km_koridor,Trans Semarang,Panjang jaringan koridor utama,285,km,2026,S37,
+ts_km_feeder,Trans Semarang,Panjang jaringan feeder,125,km,2026,S37,
+ts_operator,Trans Semarang,Operator mitra,7,operator,2026,S37,
+ts_halte,Trans Semarang,Halte / shelter / tempat perhentian,1032,titik,2022,S35,
+ts_cakupan,Trans Semarang,Cakupan wilayah administrasi terlayani,72,%,2022,S35,Standar baik: 90%
+ts_tarif_umum,Trans Semarang,Tarif umum (tunai),4000,Rp,2025,S06,Non-tunai Rp3.500
+ts_tarif_khusus,Trans Semarang,Tarif khusus,1000,Rp,2025,S06,"Pelajar, mahasiswa, lansia, veteran, disabilitas, balita"
+ts_biaya_2023,Trans Semarang,Biaya operasional 2023,250000000000,Rp,2023,S07,Sekitar Rp219 miliar dari APBD
+ts_apbd_2023,Trans Semarang,Subsidi APBD 2023,219000000000,Rp,2023,S07,
+ts_biaya_2024,Trans Semarang,Anggaran operasional 2024,180000000000,Rp,2024,S33,
+ts_target_pendapatan_2024,Trans Semarang,Target pendapatan 2024,40000000000,Rp,2024,S33,
+ts_harian,Trans Semarang,Rata-rata penumpang per hari,23000,orang/hari,2024,S33,
+ts_kapasitas_lowdeck,Trans Semarang,Kapasitas bus besar low deck baru,62,penumpang,2026,S36,32 duduk + 30 berdiri
+tj_penumpang_2025,Trans Jateng,Penumpang Trans Jateng 2025,10240745,orang,2025,S04,
+tj_okupansi_2025,Trans Jateng,Okupansi Trans Jateng,110,%,2025,S04,Lebih dari 110%
+tj_armada_bawen,Trans Jateng,Armada Semarang-Bawen,28,bus,2023,S05,Koridor lain 14 unit
+tj_armada_total,Trans Jateng,Armada Trans Jateng,112,bus,2023,S10,Pada 7 koridor
+tj_tarif_umum,Trans Jateng,Tarif umum,5000,Rp,Mei 2025,S11,Kepgub No. 100.3.3.1/124/2025
+tj_tarif_khusus,Trans Jateng,Tarif khusus,1000,Rp,Mei 2025,S11,"Pelajar, buruh, lansia, veteran, disabilitas"
+kb_2018,Kendaraan Pribadi,Kendaraan bermotor 2018,1588190,unit,2018,S16,
+kb_2021,Kendaraan Pribadi,Kendaraan bermotor 2021,1875781,unit,2021,S16,
+kb_2024,Kendaraan Pribadi,Kendaraan bermotor 2024,1985109,unit,2024,S13,
+pd_2024,Penduduk,Penduduk Kota Semarang 2024,1708833,jiwa,2024,S17,Dokumen konsep memakai 1.702.379 (BPS) - beda edisi publikasi
+perjalanan_harian,Kendaraan Pribadi,Perjalanan bermotor per hari,2817000,perjalanan,2020,S34,Diproyeksikan naik 105% pada 2030
+ka_lebaran,Kereta Api,Penumpang KA Tawang & Poncol Lebaran 2025,497297,orang,2025,S19,
+bandara_2025,Antarmoda,Penumpang Bandara Ahmad Yani 2025,2365513,orang,2025,S25,
