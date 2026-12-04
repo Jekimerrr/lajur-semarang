@@ -91,5 +91,5 @@ def tambah_kecamatan(m: folium.Map, df, kolom: str, label: str, show: bool = Fal
 def selesai(m: folium.Map, measure: bool = True):
     if measure:
         MeasureControl(position="bottomleft", primary_length_unit="meters", secondary_length_unit="kilometers").add_to(m)
-    folium.LayerControl(collapsed=False).add_to(m)
+    folium.LayerControl(collapsed=True).add_to(m)
     return m
