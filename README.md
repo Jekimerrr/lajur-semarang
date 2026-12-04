@@ -98,4 +98,4 @@ Grafik, prediksi, dan simulator akan otomatis memakai data baru.
 Penumpang Trans Semarang per koridor per bulan (PPID Kota Semarang), kendaraan per jenis 2019–2022 (BPS Jateng), geometri halte & jalur (GTFS/OSM), titik kemacetan resmi (Dishub/ATCS), dan peta rawan banjir (BPBD).
 
 ---
-*Versi data: Desember 2026. Daftar sumber lengkap ada di `data/sumber.csv` dan di halaman Katalog Data.*
+*Versi data: Desember 2026. Daftar sumber lengkap ada di `data/sumber.csv` dan di halaman Katalog Data.*..
